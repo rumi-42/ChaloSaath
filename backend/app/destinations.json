@@ -1,0 +1,506 @@
+[
+  {
+    "id": "rishikesh",
+    "name": "Rishikesh",
+    "region": "Uttarakhand",
+    "categories": [
+      "mountains",
+      "religious"
+    ],
+    "activities": [
+      "rafting",
+      "adventure",
+      "sightseeing",
+      "cafés",
+      "relaxation",
+      "culture"
+    ],
+    "travel": 1350,
+    "stay": 900,
+    "min": 2,
+    "max": 3,
+    "access": 1,
+    "hub": "Dehradun",
+    "meal": "Riverside café",
+    "attraction": "Triveni Ghat viewpoint",
+    "season": "Monsoon can disrupt river activities",
+    "transport": [
+      "train",
+      "road",
+      "air"
+    ],
+    "stays": [
+      "hotel",
+      "comfortable",
+      "resort"
+    ],
+    "diets": [
+      "vegetarian",
+      "vegan",
+      "jain",
+      "halal",
+      "gluten-free"
+    ],
+    "pace": "Relaxed options available on request"
+  },
+  {
+    "id": "manali",
+    "name": "Manali",
+    "region": "Himachal Pradesh",
+    "categories": [
+      "mountains",
+      "countryside"
+    ],
+    "activities": [
+      "adventure",
+      "trekking",
+      "cafés",
+      "sightseeing",
+      "relaxation"
+    ],
+    "travel": 2000,
+    "stay": 1150,
+    "min": 3,
+    "max": 4,
+    "access": 0,
+    "hub": "Chandigarh",
+    "meal": "Old Manali cafés",
+    "attraction": "Van Vihar area",
+    "season": "Winter road delays are possible",
+    "transport": [
+      "train",
+      "road"
+    ],
+    "stays": [
+      "hotel",
+      "homestay"
+    ],
+    "diets": [
+      "vegetarian",
+      "vegan",
+      "jain",
+      "halal",
+      "gluten-free"
+    ],
+    "pace": "Steep sections and uneven surfaces"
+  },
+  {
+    "id": "mussoorie",
+    "name": "Mussoorie",
+    "region": "Uttarakhand",
+    "categories": [
+      "mountains"
+    ],
+    "activities": [
+      "sightseeing",
+      "cafés",
+      "shopping",
+      "relaxation"
+    ],
+    "travel": 1450,
+    "stay": 1000,
+    "min": 2,
+    "max": 3,
+    "access": 1,
+    "hub": "Dehradun",
+    "meal": "Mall Road cafés",
+    "attraction": "Library Bazaar viewpoint",
+    "season": "Steep streets and rain require care",
+    "transport": [
+      "train",
+      "road",
+      "air"
+    ],
+    "stays": [
+      "hotel",
+      "comfortable",
+      "resort"
+    ],
+    "diets": [
+      "vegetarian",
+      "vegan",
+      "jain",
+      "halal",
+      "gluten-free"
+    ],
+    "pace": "Relaxed options available on request"
+  },
+  {
+    "id": "goa",
+    "name": "Panaji & North Goa",
+    "region": "Goa",
+    "categories": [
+      "beaches",
+      "cities"
+    ],
+    "activities": [
+      "adventure",
+      "cafés",
+      "sightseeing",
+      "shopping",
+      "culture",
+      "relaxation"
+    ],
+    "travel": 3500,
+    "stay": 1750,
+    "min": 2,
+    "max": 4,
+    "access": 2,
+    "hub": "Mumbai",
+    "meal": "Panaji cafés",
+    "attraction": "Miramar promenade",
+    "season": "Heavy rain can limit beach activities",
+    "transport": [
+      "train",
+      "road",
+      "air"
+    ],
+    "stays": [
+      "hotel",
+      "comfortable",
+      "resort"
+    ],
+    "diets": [
+      "vegetarian",
+      "vegan",
+      "jain",
+      "halal",
+      "gluten-free"
+    ],
+    "pace": "Relaxed options available on request"
+  },
+  {
+    "id": "jaipur",
+    "name": "Jaipur",
+    "region": "Rajasthan",
+    "categories": [
+      "cities",
+      "religious"
+    ],
+    "activities": [
+      "culture",
+      "sightseeing",
+      "shopping",
+      "cafés",
+      "relaxation"
+    ],
+    "travel": 1250,
+    "stay": 900,
+    "min": 2,
+    "max": 3,
+    "access": 2,
+    "hub": "Jaipur",
+    "meal": "Civil Lines restaurants",
+    "attraction": "Albert Hall exterior",
+    "season": "Midday heat can limit outdoor walks",
+    "transport": [
+      "train",
+      "road",
+      "air"
+    ],
+    "stays": [
+      "hotel",
+      "comfortable",
+      "resort"
+    ],
+    "diets": [
+      "vegetarian",
+      "vegan",
+      "jain",
+      "halal",
+      "gluten-free"
+    ],
+    "pace": "Relaxed options available on request"
+  },
+  {
+    "id": "udaipur",
+    "name": "Udaipur",
+    "region": "Rajasthan",
+    "categories": [
+      "cities",
+      "countryside"
+    ],
+    "activities": [
+      "culture",
+      "sightseeing",
+      "cafés",
+      "relaxation",
+      "shopping"
+    ],
+    "travel": 2450,
+    "stay": 1150,
+    "min": 2,
+    "max": 3,
+    "access": 1,
+    "hub": "Jaipur",
+    "meal": "Lake-facing cafés",
+    "attraction": "Fateh Sagar promenade",
+    "season": "Festival periods can increase crowding",
+    "transport": [
+      "train",
+      "road",
+      "air"
+    ],
+    "stays": [
+      "hotel",
+      "comfortable",
+      "resort"
+    ],
+    "diets": [
+      "vegetarian",
+      "vegan",
+      "jain",
+      "halal",
+      "gluten-free"
+    ],
+    "pace": "Relaxed options available on request"
+  },
+  {
+    "id": "varanasi",
+    "name": "Varanasi",
+    "region": "Uttar Pradesh",
+    "categories": [
+      "religious",
+      "cities"
+    ],
+    "activities": [
+      "culture",
+      "sightseeing",
+      "cafés",
+      "shopping"
+    ],
+    "travel": 1850,
+    "stay": 1000,
+    "min": 2,
+    "max": 3,
+    "access": 0,
+    "hub": "Varanasi",
+    "meal": "Cantonment restaurants",
+    "attraction": "Sarnath visitor area",
+    "season": "Many ghats involve stairs and crowds",
+    "transport": [
+      "train",
+      "road"
+    ],
+    "stays": [
+      "hotel",
+      "homestay"
+    ],
+    "diets": [
+      "vegetarian",
+      "vegan",
+      "jain",
+      "halal",
+      "gluten-free"
+    ],
+    "pace": "Steep sections and uneven surfaces"
+  },
+  {
+    "id": "darjeeling",
+    "name": "Darjeeling",
+    "region": "West Bengal",
+    "categories": [
+      "mountains",
+      "countryside"
+    ],
+    "activities": [
+      "trekking",
+      "culture",
+      "sightseeing",
+      "cafés",
+      "relaxation"
+    ],
+    "travel": 3000,
+    "stay": 1450,
+    "min": 3,
+    "max": 4,
+    "access": 0,
+    "hub": "Kolkata",
+    "meal": "Chowrasta cafés",
+    "attraction": "Tea garden viewpoint",
+    "season": "Rain can disrupt hill roads",
+    "transport": [
+      "train",
+      "road"
+    ],
+    "stays": [
+      "hotel",
+      "homestay"
+    ],
+    "diets": [
+      "vegetarian",
+      "vegan",
+      "jain",
+      "halal",
+      "gluten-free"
+    ],
+    "pace": "Steep sections and uneven surfaces"
+  },
+  {
+    "id": "nainital",
+    "name": "Nainital",
+    "region": "Uttarakhand",
+    "categories": [
+      "mountains"
+    ],
+    "activities": [
+      "sightseeing",
+      "adventure",
+      "cafés",
+      "relaxation",
+      "shopping"
+    ],
+    "travel": 1600,
+    "stay": 1050,
+    "min": 2,
+    "max": 3,
+    "access": 1,
+    "hub": "Delhi",
+    "meal": "Mall Road cafés",
+    "attraction": "Naini Lake promenade",
+    "season": "Holiday traffic can slow the lake circuit",
+    "transport": [
+      "train",
+      "road",
+      "air"
+    ],
+    "stays": [
+      "hotel",
+      "comfortable",
+      "resort"
+    ],
+    "diets": [
+      "vegetarian",
+      "vegan",
+      "jain",
+      "halal",
+      "gluten-free"
+    ],
+    "pace": "Relaxed options available on request"
+  },
+  {
+    "id": "agra",
+    "name": "Agra",
+    "region": "Uttar Pradesh",
+    "categories": [
+      "cities"
+    ],
+    "activities": [
+      "culture",
+      "sightseeing",
+      "shopping",
+      "cafés"
+    ],
+    "travel": 950,
+    "stay": 850,
+    "min": 1,
+    "max": 2,
+    "access": 2,
+    "hub": "Agra",
+    "meal": "Taj Ganj restaurants",
+    "attraction": "Mehtab Bagh area",
+    "season": "Confirm opening days before booking",
+    "transport": [
+      "train",
+      "road",
+      "air"
+    ],
+    "stays": [
+      "hotel",
+      "comfortable",
+      "resort"
+    ],
+    "diets": [
+      "vegetarian",
+      "vegan",
+      "jain",
+      "halal",
+      "gluten-free"
+    ],
+    "pace": "Relaxed options available on request"
+  },
+  {
+    "id": "kochi",
+    "name": "Kochi",
+    "region": "Kerala",
+    "categories": [
+      "beaches",
+      "cities"
+    ],
+    "activities": [
+      "culture",
+      "cafés",
+      "shopping",
+      "sightseeing",
+      "relaxation"
+    ],
+    "travel": 3650,
+    "stay": 1450,
+    "min": 2,
+    "max": 4,
+    "access": 2,
+    "hub": "Kochi",
+    "meal": "Fort Kochi cafés",
+    "attraction": "Marine Drive promenade",
+    "season": "Monsoon showers can affect waterfront plans",
+    "transport": [
+      "train",
+      "road",
+      "air"
+    ],
+    "stays": [
+      "hotel",
+      "comfortable",
+      "resort"
+    ],
+    "diets": [
+      "vegetarian",
+      "vegan",
+      "jain",
+      "halal",
+      "gluten-free"
+    ],
+    "pace": "Relaxed options available on request"
+  },
+  {
+    "id": "kumarakom",
+    "name": "Kumarakom",
+    "region": "Kerala",
+    "categories": [
+      "countryside"
+    ],
+    "activities": [
+      "relaxation",
+      "sightseeing",
+      "culture",
+      "cafés"
+    ],
+    "travel": 3900,
+    "stay": 1650,
+    "min": 2,
+    "max": 4,
+    "access": 1,
+    "hub": "Kochi",
+    "meal": "Resort restaurants",
+    "attraction": "Lakeside viewing area",
+    "season": "Confirm jetty access and boarding needs",
+    "transport": [
+      "train",
+      "road",
+      "air"
+    ],
+    "stays": [
+      "hotel",
+      "comfortable",
+      "resort"
+    ],
+    "diets": [
+      "vegetarian",
+      "vegan",
+      "jain",
+      "halal",
+      "gluten-free"
+    ],
+    "pace": "Relaxed options available on request"
+  }
+]
