@@ -106,5 +106,3 @@ Start with campus travel and friend groups, then test reunion planning with alum
 Proposed pilot targets are 100 groups and 500–800 participants, 70% lower active planning time compared with their usual process, 80% of groups reaching unanimous approval and 80% of older participants completing the workflow independently. None are measured results.
 
 For optional hosting, run Compose on a Linux host with a persistent disk, bind the frontend behind an HTTPS reverse proxy and forward WebSocket upgrades. Retain SQLite backups and use the public HTTPS origin for invitations. Review the limitations above before accepting real user data.
-
-See [the demo script](DEMO_SCRIPT.md) and [the verification report](VERIFICATION.md).
